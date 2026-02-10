@@ -178,6 +178,9 @@ header{
      display: inline-block;
      margin-top: 40px;
 }
+.smart-image{
+     width: auto;
+}
 
 
 /* Third section code start */
